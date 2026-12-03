@@ -1,0 +1,15 @@
+{
+  "type": "movie",
+  "title": "Real Genius",
+  "title_es": "",
+  "year": "1985",
+  "rating": "",
+  "watched": false,
+  "favorite": true,
+  "tags": [
+    "sci-fi",
+    "comedy"
+  ],
+  "tmdb_id": "",
+  "cover": ""
+}
