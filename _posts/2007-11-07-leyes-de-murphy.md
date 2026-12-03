@@ -176,7 +176,9 @@ Sin importar la composición exacta y el origen de la frase, su espíritu conlle
 ---
 
 #### Ley de Murphy #23
->_Nada es tan malo nunca como para que no pueda empeorar.Extensión de Gattuso de la ley de Murphy)_
+>_Nada es tan malo nunca como para que no pueda empeorar._
+>
+>⸺ Extensión de Gattuso de la ley de Murphy
 
 ---
 
