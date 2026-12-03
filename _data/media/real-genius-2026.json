@@ -1,15 +1,16 @@
 {
+  "id": "d9a991c3-845d-44bf-b344-26809fb9e89f",
   "type": "movie",
+  "watched": false,
+  "favorite": true,
   "title": "Real Genius",
   "title_es": "",
   "year": "1985",
-  "rating": "",
-  "watched": false,
-  "favorite": true,
+  "rating": "7+",
   "tags": [
     "sci-fi",
     "comedy"
   ],
-  "tmdb_id": "",
-  "cover": ""
+  "tmdb_id": "14370",
+  "cover": "https://image.tmdb.org/t/p/w500/8az0Tr8hEGDmrUH9WlFz1QIKsMy.jpg"
 }
